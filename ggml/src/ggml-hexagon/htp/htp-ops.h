@@ -68,6 +68,7 @@ enum htp_op_code {
     HTP_OP_UNARY_TANH,
     HTP_OP_UNARY_ABS,
     HTP_OP_UNARY_LOG,
+    HTP_OP_UNARY_SIN,
     HTP_OP_UNARY_RELU,
     HTP_OP_UNARY_STEP,
     HTP_OP_GLU_SWIGLU,
